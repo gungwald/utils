@@ -1,35 +1,59 @@
-! This file contains properties which configure apps based on the Xt toolkit,
-! like Motif apps or apps that use the Athena (Xaw) widget set. Each property
-! configures a particular widget (user interface component) or set of widgets.
+/*
 
-! This file is loaded by Fedora and maybe others from 
-! /etc/X11/xinit/xinitrc.common durning user login.
+This file is named:
 
-! If this file is updated, run the following command to activate the changes
-! for the current session: xrdb -merge ~/.Xresources
+    .Xdefaults on OpenBSD
 
-! application.Class.resourceName: value 
-! application*resourceName: value
-! Object names - lowercase letter
-! Class names - uppercase letter 
-! * - multiple components
-! ? - a single component
-! . - immediately adjacent components
+    and
 
-! Increase the double-click and triple-click time from the default 200 to 400.
-! The 200 value is almost humanly impossible for triple clicks and very hard
-! for double clicks. It shows a lack of understanding of human interfaces and
-! a lack of acceptance testing.
+    .Xresources on Fedora
+
+It contains properties which configure apps based on the Xt toolkit,
+like Motif or apps that use the Athena (Xaw) widget set. Each property
+configures a particular widget (user interface component) or set of
+widgets.
+
+This file is loaded by Fedora and maybe others from 
+/etc/X11/xinit/xinitrc.common durning user login.
+
+If it is updated, run the following command to activate the changes
+for the current session: xrdb -merge <file-name>
+
+Explanation of lines:
+
+application.Class.resourceName: value 
+application*resourceName: value
+
+Explanation of objects on each line:
+
+Object names - lowercase letter
+Class names - uppercase letter 
+* - multiple components
+? - a single component
+. - immediately adjacent components
+
+*/
+
+/*
+Increase the double-click and triple-click time from the default 200 to 400.
+The 200 value is almost humanly impossible for triple clicks and very hard
+for double clicks. It shows a lack of understanding of human interfaces and
+a lack of acceptance testing.
+*/
+
 ! Unfortunately this does not seem to be working in nedit.
 !XmMultiClickTime: 400
 ! This one works
 *multiClickTime: 400
 
-/* The default blue of old Motif */
+/* The default blue of old Motif. I think it is Motif 1.2. Motif 2 is 
+   a boring grey colour. */
 *.background: rgb:72/9f/ff
 *.foreground: Black
 *.highlightColor: Yellow
 
+/*
+! These probably only affect the Xt (Athena or Motif) version of Vim.
 Vim*useSchemes:			all
 Vim*sgiMode:			true
 Vim*useEnhancedFSB:		true
@@ -40,6 +64,7 @@ Vim.menuFont:	     -*-hlv-*-*-*-*-17-*-*-*-*-*-*-*
 Vim.menuFontSet:     -*-hlv-*-*-*-*-17-*-*-*-*-*-*-*
 Vim*scrollBackground:		LightBlue
 Vim*scrollForeground:		Blue
+*/
 
 /*
 
