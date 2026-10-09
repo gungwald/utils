@@ -1,0 +1,6 @@
+#!/bin/sh
+
+# On OpenBSD the closest command to lspci is pcidump and it requires root
+# privileges.
+
+doas pcidump

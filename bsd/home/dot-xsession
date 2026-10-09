@@ -1,0 +1,31 @@
+# Add my personal fonts.
+xset +fp "/home/bill/.fonts-pcf"/
+xset fp rehash
+
+# Start a terminal.
+if [ -e /usr/local/bin/st ]
+then
+  #st -f '-adobe-courier-bold-r-normal--14-140-75-75-m-90-iso8859-1' &
+  #st -f "-adobe-courier-bold-r-normal--18-180-75-75-m-110-iso8859-1" &
+  st -f "-adobe-courier-medium-r-normal--17-120-100-100-m-100-iso10646-1" -t 'Simple Term' &
+else
+  xterm &
+fi
+
+# Icewm will set the background.
+#xsetroot -solid SlateGrey
+
+# Set the background because icewm doesn't seem to do it by itself.
+# Maybe it is doing it because this seems to cause it to be done twice.
+icewmbg
+
+# .profile is not run if you login from the X server
+if [ -f $HOME/.profile ]
+then
+  . $HOME/.profile
+fi
+
+# Start a window manager.
+#exec openbox
+exec icewm
+#exec jwm

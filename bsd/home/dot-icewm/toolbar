@@ -1,0 +1,4 @@
+prog "Xfe - X File Explorer" /usr/local/share/xfe/icons/default-theme/xfe.png xfe
+prog "Dillo - Web Browser" /usr/local/share/pixmaps/dillo.xpm dillo
+prog "st - Simple Terminal" /usr/X11R6/include/X11/pixmaps/xterm-color_32x32.xpm  /usr/local/bin/st -f -adobe-courier-medium-r-normal--20-140-100-100-m-110-iso8859-1
+#prog "Run Command" gtk-execute.png xde-run
