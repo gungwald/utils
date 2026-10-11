@@ -3,11 +3,36 @@
 OS=`uname -s`
 
 case $OS in
-	Darwin)	diskutil list		;;
-	Linux)	lsblk			;;
-	SunOS)	rmformat -l		;;
-	*BSD*)	camcontrol devlist	;;
-	*)	echo Unknown OS: $OS	;;
+    Darwin)
+        diskutil list
+        ;;
+    Linux)
+        echo
+        echo DISKS
+        echo -----
+        echo
+        lsblk --output=NAME,TRAN,TYPE,SIZE,ROTA,PTTYPE,HCTL,VENDOR,MODEL,REV,SERIAL \
+            | grep -v ' loop ' | grep -v ' part ' \
+            | sed 's/ROTA /OPERATION /' \
+            | sed 's/   1 /     spin /' \
+            | sed 's/   0 /    fixed /' \
+            | sed 's/HCTL/SCSI/'
+        echo
+        echo
+        echo PARTITIONS
+        echo ----------
+        echo
+        lsblk --output=NAME,TYPE,SIZE,PTTYPE,PARTN,FSTYPE,FSVER,PARTTYPENAME,MOUNTPOINTS \
+            | grep -v ' loop ' \
+        ;;
+    SunOS)
+        rmformat -l
+        ;;
+    *BSD*)
+        camcontrol devlist
+        ;;
+    *)
+        echo $0: Unknown OS: $OS
+        ;;
 esac
 
-https://marketplace.eclipse.org/
