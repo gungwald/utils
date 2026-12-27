@@ -1,0 +1,2 @@
+#!/bin/sh
+env __GLX_VENDOR_LIBRARY_NAME=mesa GDK_BACKEND=x11 ~/.minecraft/launcher/minecraft-launcher
