@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/sh
 
 getAbsolutePath()
 {
@@ -44,5 +44,5 @@ if [ -n "$PGM" ]
 then
     exec "$PGM" "$@"
 else
-    echo $SELF: can\'t find it
+    echo $SELF: Vim cannot be found. Maybe it needs to be installed.
 fi

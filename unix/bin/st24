@@ -3,5 +3,15 @@
 #st -f "-adobe-courier-bold-r-normal--18-180-75-75-m-110-iso8859-1" &
 #st -f "-adobe-courier-medium-r-normal--17-120-100-100-m-100-iso10646-1" &
 #st -f '-adobe-courier-medium-r-normal--20-140-100-100-m-110-iso8859-1' &
-st -f '-adobe-courier-medium-r-normal--24-240-75-75-m-150-iso8859-1' \
-	-g '60x25' -t 'Simple Terminal - 24 Point Font' &
+#st -f '-adobe-courier-medium-r-normal--24-240-75-75-m-150-iso8859-1' \
+#	-g '60x25' -t "st (24-Pt)" &
+ 
+ 
+# iso10646 = Universal Coded Character Set (UCS) which is Unicode
+# iso8859  = Latin (Western Character Sets) 8-bit
+# ptSiz    = Decipoints (180 decipoints / 10 = 18 points)
+# resx,y   = * (chosen automatically to fit X server's ppi)
+
+       
+st -f '-adobe-courier-medium-r-*-*-*-240-*-*-m-*-iso8859-1' \
+	-g '60x25' -t "st (24-Pt)" &

@@ -1,0 +1,9 @@
+#!/bin/sh
+
+# iso10646 = Universal Coded Character Set (UCS) which is Unicode
+# iso8859  = Latin (Western Character Sets) 8-bit
+# ptSiz    = Decipoints (180 decipoints / 10 = 18 points)
+# resx,y   = * (chosen automatically to fit X server's ppi)
+
+st -f '-b&h-lucidatypewriter-medium-r-*-*-*-100-100-100-m-*-iso8859-1' -t 'st (10-Pt)' &
+

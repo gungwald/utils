@@ -1,0 +1,12 @@
+#!/bin/sh
+#st -f '-adobe-courier-bold-o-normal--14-140-75-75-m-90-iso10646-1' &
+#st -f "-adobe-courier-bold-r-normal--18-180-75-75-m-110-iso8859-1" &
+#st -f "-adobe-courier-medium-r-normal--17-120-100-100-m-100-iso10646-1" &
+#st -f '-adobe-courier-medium-r-normal--20-140-100-100-m-110-iso8859-1' &
+
+# iso10646 = Universal Coded Character Set (UCS) which is Unicode
+# iso8859  = Latin (Western Character Sets) 8-bit
+# ptSiz    = Decipoints (180 decipoints / 10 = 18 points)
+# resx,y   = * (chosen automatically to fit X server's ppi)
+
+st -f '-adobe-courier-medium-r-normal-*-*-140-100-100-m-*-iso8859-1' -t 'st (14-Pt)' &
